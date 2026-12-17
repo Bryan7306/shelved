@@ -1,0 +1,29 @@
+@import "nav.css";
+@import "tmdb.css";
+
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Verdana;
+    background-color: #1f2a3c;
+}
+
+h1, h2, h3, hr {
+    color: #be5961;
+}
+
+p, a{
+    color: #ffffffa2;
+}
+
+.centered {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.prevent-select {
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}

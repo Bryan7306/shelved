@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles/main.css') }}"></script>
+        <title>Shelved - {% block title %}{% endblock %}</title>
+        <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='res/img/logo.png') }}">
+    </head>
+    <header class="prevent-select">
+        <div class="nav-bar">
+            <h2>Shelved</h2>
+            <img class="logo" src="{{ url_for('static', filename='res/img/logo.png') }}">
+            <nav class="nav-options">
+                <ul>
+                    <li><a href="{{ url_for('index') }}">Home</a></li>
+                    <li><a href="#">Discover</a></li>
+                    <li><a href="#">Collection</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Profile</a></li>
+                </ul>
+            </nav>
+            <div class="nav-dropdown">
+                <button class="dropbtn"><img src="{{ url_for('static', filename='res/img/dropdown.png') }}"></button>
+                <div class="dropdown-content">
+                    <a href="#">Home</a>
+                    <a href="#">Discover</a>
+                    <a href="#">Collection</a>
+                    <a href="#">Wishlist</a>
+                    <a href="#">Profile</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <body>
+        {% block content %}
+        {% endblock %}
+    </body>
+</html>

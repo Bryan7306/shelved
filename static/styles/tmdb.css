@@ -1,0 +1,22 @@
+#movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+.movie-card {
+    text-align: center;
+}
+
+.movie-poster {
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.movie-title {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #ffffffa2;
+}
